@@ -1,0 +1,169 @@
+{
+  "dataset": "demo",
+  "n_train": 4500,
+  "n_test": 1500,
+  "oof_accuracy_train": 0.9428888888888889,
+  "A_abstention": {
+    "target_accuracy": 0.97,
+    "baseline_accuracy": 0.9386666666666666,
+    "global_threshold": 0.6041746042653235,
+    "register_thresholds": {
+      "academic": 0.43451456748775835,
+      "news": 0.6982791862286322,
+      "social": 0.8645433481269157
+    },
+    "global": {
+      "coverage": 0.9486666666666667,
+      "selective_accuracy": 0.966268446943078
+    },
+    "per_register_thresholds": {
+      "coverage": 0.832,
+      "selective_accuracy": 0.9935897435897436
+    },
+    "by_register": {
+      "academic": {
+        "baseline_accuracy": 1.0,
+        "global": {
+          "coverage": 1.0,
+          "selective_accuracy": 1.0
+        },
+        "per_register": {
+          "coverage": 1.0,
+          "selective_accuracy": 1.0
+        }
+      },
+      "news": {
+        "baseline_accuracy": 0.998,
+        "global": {
+          "coverage": 0.998,
+          "selective_accuracy": 1.0
+        },
+        "per_register": {
+          "coverage": 0.998,
+          "selective_accuracy": 1.0
+        }
+      },
+      "social": {
+        "baseline_accuracy": 0.818,
+        "global": {
+          "coverage": 0.848,
+          "selective_accuracy": 0.8867924528301887
+        },
+        "per_register": {
+          "coverage": 0.498,
+          "selective_accuracy": 0.9678714859437751
+        }
+      }
+    },
+    "ece_calibrated": 0.030534831950125692,
+    "ece_raw_svm_softmax": 0.26927312140762655
+  },
+  "B_explanations": {
+    "n_docs": 300,
+    "top_k": 3,
+    "mean_words_removed": 3.8,
+    "evidence_removed": {
+      "mean_confidence_drop": 0.21160911403934923,
+      "prediction_flip_rate": 0.24
+    },
+    "random_removed": {
+      "mean_confidence_drop": 0.039888254117469504,
+      "prediction_flip_rate": 0.07
+    }
+  },
+  "C_register_detection": {
+    "accuracy": 1.0,
+    "confusion": {
+      "academic": {
+        "academic": 500,
+        "news": 0,
+        "social": 0
+      },
+      "news": {
+        "academic": 0,
+        "news": 500,
+        "social": 0
+      },
+      "social": {
+        "academic": 0,
+        "news": 0,
+        "social": 500
+      }
+    }
+  },
+  "D_active_learning": {
+    "random": {
+      "20": 0.4441333333333334,
+      "60": 0.736,
+      "100": 0.8342666666666666,
+      "200": 0.9019999999999999,
+      "400": 0.9246666666666666
+    },
+    "least_confidence": {
+      "20": 0.4441333333333334,
+      "60": 0.5664,
+      "100": 0.7505333333333334,
+      "200": 0.8812,
+      "400": 0.9121333333333332
+    },
+    "margin": {
+      "20": 0.4441333333333334,
+      "60": 0.7533333333333333,
+      "100": 0.8480000000000001,
+      "200": 0.8924,
+      "400": 0.9109333333333334
+    }
+  },
+  "E_typos": [
+    {
+      "features": "word only",
+      "typo_rate": 0.0,
+      "accuracy": 0.9386666666666666
+    },
+    {
+      "features": "word only",
+      "typo_rate": 0.1,
+      "accuracy": 0.93
+    },
+    {
+      "features": "word only",
+      "typo_rate": 0.2,
+      "accuracy": 0.924
+    },
+    {
+      "features": "word only",
+      "typo_rate": 0.3,
+      "accuracy": 0.908
+    },
+    {
+      "features": "word only",
+      "typo_rate": 0.4,
+      "accuracy": 0.8933333333333333
+    },
+    {
+      "features": "word + char n-grams",
+      "typo_rate": 0.0,
+      "accuracy": 0.9393333333333334
+    },
+    {
+      "features": "word + char n-grams",
+      "typo_rate": 0.1,
+      "accuracy": 0.936
+    },
+    {
+      "features": "word + char n-grams",
+      "typo_rate": 0.2,
+      "accuracy": 0.9346666666666666
+    },
+    {
+      "features": "word + char n-grams",
+      "typo_rate": 0.3,
+      "accuracy": 0.9233333333333333
+    },
+    {
+      "features": "word + char n-grams",
+      "typo_rate": 0.4,
+      "accuracy": 0.9186666666666666
+    }
+  ]
+}

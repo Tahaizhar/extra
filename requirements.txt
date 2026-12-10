@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+joblib
+# optional: better stemmer / WordNet lemmatizer (the code falls back to built-in ones without it)
+# nltk

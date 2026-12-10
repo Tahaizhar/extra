@@ -1,0 +1,13 @@
+train_on,test_on,accuracy,macro_f1
+academic,academic,0.998,0.99799994999875
+academic,news,1.0,1.0
+academic,social,0.808,0.8073789489052832
+news,academic,1.0,1.0
+news,news,1.0,1.0
+news,social,0.844,0.843212388456853
+social,academic,1.0,1.0
+social,news,0.998,0.99799994999875
+social,social,0.814,0.8138653077999214
+all (mixed),academic,1.0,1.0
+all (mixed),news,0.998,0.99799994999875
+all (mixed),social,0.804,0.8038894356526836

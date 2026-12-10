@@ -1,0 +1,32 @@
+{
+  "dataset": "demo",
+  "n_train": 4500,
+  "n_test": 1500,
+  "n_classes": 5,
+  "stemmer": "built-in light stemmer",
+  "lemmatizer": "built-in heuristic lemmatizer",
+  "selection_n": 3000,
+  "best_prep": "stop + stemming",
+  "best_model": "LogisticRegression",
+  "final": {
+    "model": "LogisticRegression",
+    "preprocessing": "stop + stemming",
+    "accuracy": 0.9373333333333334,
+    "macro_f1": 0.9373571118639308,
+    "fit_seconds": 0.4566535949707031
+  },
+  "final_by_register": {
+    "academic": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "news": {
+      "accuracy": 0.998,
+      "macro_f1": 0.99799994999875
+    },
+    "social": {
+      "accuracy": 0.814,
+      "macro_f1": 0.8140162969685303
+    }
+  }
+}

@@ -1,0 +1,11 @@
+features,typo_rate,accuracy
+word only,0.0,0.9386666666666666
+word only,0.1,0.93
+word only,0.2,0.924
+word only,0.3,0.908
+word only,0.4,0.8933333333333333
+word + char n-grams,0.0,0.9393333333333334
+word + char n-grams,0.1,0.936
+word + char n-grams,0.2,0.9346666666666666
+word + char n-grams,0.3,0.9233333333333333
+word + char n-grams,0.4,0.9186666666666666
