@@ -1,5 +1,7 @@
 # Topic classifier that knows when it is unsure
 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Tahaizhar/extra?quickstart=1)
+
 A supervised multi-class text classifier for assigning a topic to news, academic and social-media
 text. The baseline is a standard pipeline (stop words, stemming/lemmatizing, TF-IDF, Naive Bayes /
 SVM / logistic regression). On top of it sit four features that a plain classifier does not have:
@@ -80,4 +82,13 @@ git init && git add . && git commit -m "Topic classifier with abstention, explan
 git branch -M main
 git remote add origin <your-repo-url>
 git push -u origin main
+```
+
+
+## Run it in the browser
+
+Click **Open in GitHub Codespaces** at the top. When it has loaded, run in the terminal:
+
+```bash
+python run_experiments.py
 ```
